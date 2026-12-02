@@ -107,7 +107,7 @@
         <a href="#en">English</a>
       </nav>
       <h1 id="fr">Politique de confidentialité — Applications Lunacode</h1>
-      <p class="date">Date d’effet : 25 novembre 2026</p>
+      <p class="date">Date d’effet : 2 décembre 2026</p>
     </header>
 
     <p>Cette politique décrit la manière dont <strong>Lunacode</strong> traite les informations dans ses applications Android. Elle s’applique à l’ensemble des applications listées ci-dessous, ainsi qu’aux applications Lunacode qui y renvoient. Les principes communs valent pour toutes, sauf mention contraire dans la section de l’application concernée.</p>
@@ -220,6 +220,31 @@
     <p><strong>Suppression des données :</strong> vous pouvez supprimer les données locales à tout moment en effaçant les données de l’application dans les réglages d’Android, ou en désinstallant l’application. Pour limiter le suivi publicitaire, vous pouvez aussi réinitialiser ou supprimer l’identifiant publicitaire dans les réglages d’Android. Les données éventuellement déjà transmises à Google sont traitées selon la politique de Google.</p>
     <p><strong>Contact :</strong> pour toute question relative à OnlyFacts ou à cette politique, écrivez à <a href="mailto:Lunacode.dev@proton.me">Lunacode.dev@proton.me</a>.</p>
 
+    <h3 id="apnea-one">APNEA ONE</h3>
+    <p><strong>Identifiant Android :</strong> <code>com.lunacode.apneaone</code></p>
+    <p>APNEA ONE est une application d’entraînement à l’apnée et au freediving, conçue pour fonctionner hors ligne. Elle permet de suivre des séances (chrono, tables CO₂ et O₂, programmes), d’enregistrer un historique, d’analyser vos entraînements, et, si vous le souhaitez, de relier un capteur Bluetooth (par exemple un cardiofréquencemètre Polar ou un oxymètre de pouls) afin d’enregistrer la fréquence cardiaque et la saturation en oxygène (SpO₂) pendant vos séances.</p>
+    <p><strong>Données collectées :</strong> aucune par Lunacode. APNEA ONE n’envoie pas vos données d’entraînement vers un serveur géré par Lunacode. Aucun compte n’est exigé. Aucune publicité n’est intégrée, et aucun outil d’analyse d’audience ou kit de suivi publicitaire n’est utilisé.</p>
+    <p><strong>Stockage local :</strong> l’historique des séances, les records, les réglages, les programmes et, le cas échéant, les mesures de fréquence cardiaque et de SpO₂ restent <strong>uniquement sur votre appareil</strong>. Vous pouvez exporter et importer une copie au format JSON, puis la conserver où vous le souhaitez (par exemple dans votre propre espace de stockage). Un site compagnon (<a href="https://lunacode-apnea-one.web.app">lunacode-apnea-one.web.app</a>) permet de consulter et de modifier ces copies sur un ordinateur : les fichiers sont lus dans votre navigateur et ne sont pas envoyés à un serveur de Lunacode. L’application participe à la sauvegarde automatique d’Android, dans les conditions indiquées à la section 3.</p>
+    <p><strong>Permissions :</strong></p>
+    <ul>
+      <li><strong>Bluetooth</strong> (<code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>, <code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>) : pour détecter et relier, uniquement si vous le demandez, un capteur compatible. La permission de scan est déclarée avec l’indicateur « jamais pour la localisation » (<code>neverForLocation</code>). Sur les versions d’Android antérieures à Android 12, une permission de localisation précise (<code>ACCESS_FINE_LOCATION</code>) peut être demandée : elle sert uniquement à la recherche d’appareils Bluetooth, et non à déterminer ni à enregistrer votre position.</li>
+      <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) et <strong>service au premier plan</strong> : pour afficher le déroulement d’une séance lorsque l’application n’est pas au premier plan, et, le cas échéant, des rappels locaux. Aucune donnée n’est envoyée à Lunacode.</li>
+      <li><strong>Vibreur</strong> (<code>VIBRATE</code>) : pour des signaux haptiques pendant une séance, si vous les activez.</li>
+      <li><strong>Démarrage de l’appareil</strong> (<code>RECEIVE_BOOT_COMPLETED</code>) : pour rétablir localement des éléments éventuellement programmés après un redémarrage. Aucune donnée n’est envoyée.</li>
+      <li><strong>Réseau et facturation</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.android.vending.BILLING</code>) : uniquement pour la distribution, les achats intégrés et les services associés de Google Play (par exemple une offre Premium ou une demande d’avis facultative). Lunacode n’exploite aucun serveur qui lui soit propre pour cette application et n’y transmet pas vos séances.</li>
+    </ul>
+    <p><strong>Santé Connect (Health Connect) :</strong> APNEA ONE propose un export facultatif vers Santé Connect (nom affiché en français sur Android ; « Health Connect » en anglais). Cette fonction est <strong>désactivée par défaut</strong>. Elle n’est utilisée que si vous l’activez et accordez les autorisations correspondantes. L’application <strong>écrit uniquement</strong>, à partir de ses propres séances d’apnée enregistrées avec des capteurs Bluetooth, les données suivantes : fréquence cardiaque, saturation en oxygène (SpO₂) et séances d’activité physique (exercise sessions). Elle <strong>ne lit aucune donnée</strong> présente dans Santé Connect. Ces écritures restent sur l’appareil ; l’application n’envoie pas ces données vers un serveur. Elles ne sont pas utilisées à des fins publicitaires, ne sont pas vendues et ne sont pas partagées avec des tiers par Lunacode. Vous pouvez retirer les autorisations à tout moment dans Santé Connect, et y supprimer les données concernées.</p>
+    <p><strong>Tiers ou services en ligne :</strong> Google Play (distribution, facturation des achats intégrés et, le cas échéant, formulaire d’avis intégré). Lorsque vous utilisez Santé Connect, le service Santé Connect / Health Connect de Google, présent sur votre appareil, conserve les données que vous avez accepté d’y écrire, conformément à la politique de confidentialité de Google. Lunacode n’a pas de serveur qui lui soit propre. Les traitements effectués par Google relèvent de ses propres politiques : <a href="https://policies.google.com/privacy?hl=fr">Politique de confidentialité de Google</a>.</p>
+    <p><strong>Liens et actions externes, uniquement si vous les déclenchez :</strong></p>
+    <ul>
+      <li>un bouton peut ouvrir la fiche de l’application sur Google Play, par exemple pour laisser un avis ;</li>
+      <li>un bouton de contact peut ouvrir votre application de messagerie, à destination de <a href="mailto:Lunacode.dev@proton.me">Lunacode.dev@proton.me</a> ;</li>
+      <li>l’application peut proposer une demande d’avis facultative via l’API d’évaluation intégrée de Google Play. Google décide si le formulaire s’affiche et traite l’avis conformément à sa propre politique. Lunacode ne reçoit pas le contenu de votre avis ;</li>
+      <li>vous pouvez exporter ou importer un fichier JSON via le sélecteur de fichiers d’Android, vers l’emplacement de votre choix.</li>
+    </ul>
+    <p><strong>Exceptions aux principes communs :</strong> l’application déclare une permission d’accès au réseau afin de communiquer avec Google Play pour la facturation et les services associés. Elle n’envoie pas vos données d’entraînement à un serveur de Lunacode. L’export vers Santé Connect, décrit ci-dessus, n’a lieu que si vous l’activez.</p>
+    <p><strong>Contact :</strong> pour toute question relative à APNEA ONE ou à cette politique, écrivez à <a href="mailto:Lunacode.dev@proton.me">Lunacode.dev@proton.me</a>.</p>
+
     <div class="template">
       <h3 id="gabarit">Gabarit pour une nouvelle application</h3>
       <p><em>Dupliquez cette sous-section pour chaque nouvelle application, puis remplacez les mentions entre crochets. Supprimez les lignes qui ne s’appliquent pas, et indiquez clairement toute exception aux principes communs.</em></p>
@@ -236,7 +261,7 @@
     <hr>
 
     <h1 id="en">Privacy Policy — Lunacode Apps</h1>
-    <p class="date">Effective date: 25 November 2026</p>
+    <p class="date">Effective date: 2 December 2026</p>
 
     <p>This policy explains how <strong>Lunacode</strong> handles information in its Android applications. It applies to all of the apps listed below, and to Lunacode apps that link to this page. The common principles apply to every app, unless the section for that app says otherwise.</p>
 
@@ -347,6 +372,31 @@
     <p><strong>Children:</strong> OnlyFacts is not directed at children under 13.</p>
     <p><strong>Deleting your data:</strong> you can delete the local data at any time by clearing the app’s data in Android settings, or by uninstalling the app. To limit advertising tracking, you can also reset or delete your advertising ID in Android settings. Any data already sent to Google is handled under Google’s privacy policy.</p>
     <p><strong>Contact:</strong> for any question about OnlyFacts or this policy, write to <a href="mailto:Lunacode.dev@proton.me">Lunacode.dev@proton.me</a>.</p>
+
+    <h3 id="apnea-one-en">APNEA ONE</h3>
+    <p><strong>Android package name:</strong> <code>com.lunacode.apneaone</code></p>
+    <p>APNEA ONE is an apnea and freediving training app designed to work offline. It lets you follow sessions (timer, CO₂ and O₂ tables, programmes), keep a history, review your training, and, if you wish, connect a Bluetooth sensor (for example a Polar heart-rate monitor or a pulse oximeter) to record heart rate and oxygen saturation (SpO₂) during your sessions.</p>
+    <p><strong>Data collected:</strong> none by Lunacode. APNEA ONE does not send your training data to a server operated by Lunacode. No account is required. No advertising is included, and no analytics tools or advertising trackers are used.</p>
+    <p><strong>Local storage:</strong> session history, personal records, settings, programmes and, where applicable, heart-rate and SpO₂ measurements remain <strong>only on your device</strong>. You can export and import a copy as a JSON file and keep it wherever you choose (for example in your own storage). A companion website (<a href="https://lunacode-apnea-one.web.app">lunacode-apnea-one.web.app</a>) lets you view and edit these copies on a computer: files are read in your browser and are not sent to a Lunacode server. The app participates in Android backup, under the conditions set out in section 3.</p>
+    <p><strong>Permissions:</strong></p>
+    <ul>
+      <li><strong>Bluetooth</strong> (<code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>, <code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>): to discover and connect a compatible sensor, only if you choose to do so. The scan permission is declared with the “never for location” flag (<code>neverForLocation</code>). On Android versions prior to Android 12, a fine location permission (<code>ACCESS_FINE_LOCATION</code>) may be requested: it is used only to scan for Bluetooth devices, not to determine or record your location.</li>
+      <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) and a <strong>foreground service</strong>: to show a session in progress when the app is not in the foreground, and, where applicable, local reminders. No data is sent to Lunacode.</li>
+      <li><strong>Vibrate</strong> (<code>VIBRATE</code>): for haptic cues during a session, if you enable them.</li>
+      <li><strong>Boot completed</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): to restore locally scheduled items after a device restart. No data is sent.</li>
+      <li><strong>Network and billing</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.android.vending.BILLING</code>): only for distribution, in-app purchases and related Google Play services (for example a Premium offer or an optional in-app review prompt). Lunacode does not operate its own server for this app and does not transmit your sessions to one.</li>
+    </ul>
+    <p><strong>Health Connect (Santé Connect):</strong> APNEA ONE offers an optional export to Health Connect (the name shown in English; “Santé Connect” in French on Android). This feature is <strong>disabled by default</strong>. It is used only if you turn it on and grant the corresponding permissions. The app <strong>writes only</strong>, from its own apnea sessions recorded with Bluetooth sensors, the following data: heart rate, oxygen saturation (SpO₂) and exercise sessions. It does <strong>not read any data</strong> from Health Connect. These writes remain on the device; the app does not send this data to any server. It is not used for advertising, is not sold, and is not shared with third parties by Lunacode. You can revoke the permissions at any time in Health Connect, and delete the data there.</p>
+    <p><strong>Third parties or online services:</strong> Google Play (distribution, in-app billing and, where applicable, the in-app review form). When you use Health Connect, Google’s Health Connect service on your device keeps the data you have agreed to write to it, in accordance with Google’s privacy policy. Lunacode has no server of its own. Processing carried out by Google is governed by its own policies: <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+    <p><strong>External links and actions, only if you trigger them:</strong></p>
+    <ul>
+      <li>a button may open the app’s Google Play listing, for example to leave a review;</li>
+      <li>a contact button may open your email app, addressed to <a href="mailto:Lunacode.dev@proton.me">Lunacode.dev@proton.me</a>;</li>
+      <li>the app may offer an optional review prompt through the Google Play In-App Review API. Google decides whether the form is shown and handles the review under its own policy. Lunacode does not receive the content of your review;</li>
+      <li>you can export or import a JSON file through the Android file picker, to a location of your choice.</li>
+    </ul>
+    <p><strong>Exceptions to the common principles:</strong> the app declares a network permission in order to communicate with Google Play for billing and related services. It does not send your training data to a Lunacode server. The Health Connect export described above takes place only if you enable it.</p>
+    <p><strong>Contact:</strong> for any question about APNEA ONE or this policy, write to <a href="mailto:Lunacode.dev@proton.me">Lunacode.dev@proton.me</a>.</p>
 
     <div class="template">
       <h3 id="template">Template for a new app</h3>
